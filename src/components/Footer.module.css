@@ -1,0 +1,61 @@
+.footer {
+  background: #0A0800;
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.container { max-width: 1100px; margin: 0 auto; }
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.logo em {
+  font-style: italic;
+  color: var(--cream);
+}
+
+.tagline {
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--smoke);
+  margin-bottom: 2rem;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.links button,
+.links a {
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--smoke);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.links button:hover,
+.links a:hover {
+  color: var(--gold);
+}
+
+.copy {
+  font-size: 0.75rem;
+  color: #3A3528;
+}
